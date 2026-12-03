@@ -37,7 +37,7 @@ export default function Home() {
         </p>
         <div className="flex flex-wrap gap-3">
           <Link
-            to="/download"
+            to="/download/"
             className="inline-flex items-center gap-2 rounded-md bg-primary text-primary-foreground hover:bg-primary/90 transition-colors text-sm font-semibold"
             style={{ minHeight: 44, padding: '0 18px' }}
           >

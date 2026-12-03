@@ -27,6 +27,13 @@ export default defineConfig({
     dirStyle: 'nested',
     script: 'async',
     formatting: 'none',
+    // GitHub Pages serves nested pages at /page/ (it 301s /page there), so render each
+    // route at that URL to keep the prerendered HTML in step with the browser. Also
+    // prerender the catch-all NotFound route as a real 404 page.
+    includedRoutes: (paths) => [
+      ...paths.map((p) => (p.endsWith('/') ? p : `${p}/`)),
+      '/404',
+    ],
   },
   clearScreen: false,
 });

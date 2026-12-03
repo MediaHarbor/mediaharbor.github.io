@@ -8,15 +8,15 @@ import { DISCORD_URL, GITHUB_URL } from '../data/links';
 type NavItem = { to: string; icon: React.ComponentType<{ className?: string }>; label: string };
 
 const TOP: NavItem[] = [
-  { to: '/',         icon: Home,       label: 'Home' },
-  { to: '/download', icon: Download,   label: 'Download' },
-  { to: '/faq',      icon: CircleHelp, label: 'FAQ' },
+  { to: '/',          icon: Home,       label: 'Home' },
+  { to: '/download/', icon: Download,   label: 'Download' },
+  { to: '/faq/',      icon: CircleHelp, label: 'FAQ' },
 ];
 
 const PREVIEW: NavItem[] = [
-  { to: '/search',   icon: Search,   label: 'Search' },
-  { to: '/library',  icon: Library,  label: 'Library' },
-  { to: '/settings', icon: Settings, label: 'Settings' },
+  { to: '/search/',   icon: Search,   label: 'Search' },
+  { to: '/library/',  icon: Library,  label: 'Library' },
+  { to: '/settings/', icon: Settings, label: 'Settings' },
 ];
 
 function Item({ to, icon: Icon, label }: NavItem) {

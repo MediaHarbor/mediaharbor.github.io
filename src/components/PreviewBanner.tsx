@@ -8,7 +8,7 @@ export function PreviewBanner({ name }: { name: string }) {
       <span>
         This is a preview of the in-app <strong>{name}</strong> screen.
       </span>
-      <Link to="/download" className="underline decoration-primary/60 underline-offset-2 hover:text-primary">
+      <Link to="/download/" className="underline decoration-primary/60 underline-offset-2 hover:text-primary">
         Download MediaHarbor →
       </Link>
     </div>

@@ -1,7 +1,4 @@
 User-agent: *
 Allow: /
-Disallow: /search
-Disallow: /library
-Disallow: /settings
 
-Sitemap: https://mediaharbor.github.io/sitemap.xml
+Sitemap: https://mediaharbor.org/sitemap.xml

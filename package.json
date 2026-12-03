@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite-react-ssg dev",
-    "build": "vite-react-ssg build && cp dist/index.html dist/404.html",
+    "build": "vite-react-ssg build && mv dist/404/index.html dist/404.html && rmdir dist/404",
     "preview": "vite preview"
   },
   "devDependencies": {
